@@ -1,6 +1,6 @@
 # initial nixos install
 
-`nixos-anywhere --flake .#machine --target-host root@10.1.1.30`
+`nixos-anywhere --flake .#machine --target-host root@10.1.1.30 --build-on-remote --build-on remote`
 
 # update nixos
 
