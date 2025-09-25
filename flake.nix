@@ -25,7 +25,7 @@
     pkgs = import nixpkgs {inherit system;};
   in {
     nixosConfigurations = {
-      host = nixpkgs.lib.nixosSystem {
+      machine = nixpkgs.lib.nixosSystem {
         inherit system;
 
         modules = [
